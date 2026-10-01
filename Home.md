@@ -40,7 +40,7 @@
 | What does Remove App take? | Only files found by exact name in listed Library folders. See [App Removal](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#app-removal). |
 | Why does the scan say "at least"? | macOS blocked some folders. Turn on Full Disk Access, then see [Skipped](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#skipped). |
 | Why will `d` in Disk not clean an item? | It is outside the allowed folders. The box says why. See [The Path Check](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#the-path-check). |
-| Why is my free space different from Finder? | Finder adds space macOS can clear on its own. This is part of the [Clarity Pass](https://github.com/ado11231/neet/blob/master/docs/ROADMAP.md#8-clarity-pass). |
+| Why is my free space different from Finder? | Finder adds purgeable space, which macOS clears on its own when space runs low. Home shows both numbers. See [Home](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#home) and [Terms](https://github.com/ado11231/neet/blob/master/docs/FEATURES.md#terms). |
 
 ## Project Links
 
