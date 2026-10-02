@@ -32,14 +32,14 @@
 
 | Question | Answer |
 | --- | --- |
-| Can neet delete my files for good? | No. Everything goes to the Trash, and Put Back restores it. See [The Promises](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#the-promises). |
+| Can neet delete my files permanently? | Your files, no. They go to the Trash, and Put Back restores them. Simulator runtimes and Docker data cannot go to the Trash, so their own tools remove them, only after a red question that says so. See [The Promises](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#the-promises). |
 | Which folders can Deep Clean touch? | Only a short fixed list of cache, log, and build folders. See [Allowed Folders](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#allowed-folders). |
 | Which folders are never touched? | Your own files, cloud files, keychains, and SSH keys, among others. See [Protected Folders](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#protected-folders). |
 | What does each cleanup rule remove? | See [Built In Rules](https://github.com/ado11231/neet/blob/master/docs/FEATURES.md#built-in-rules) and [Risk Levels](https://github.com/ado11231/neet/blob/master/docs/FEATURES.md#risk-levels). |
 | Can I write my own rules? | Yes, in `~/.config/neet/rules/`. See [Cleanup Rules](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#cleanup-rules). |
 | What does Remove App take? | Only files found by exact name in listed Library folders. See [App Removal](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#app-removal). |
 | Why does the scan say "at least"? | macOS blocked some folders. Turn on Full Disk Access, then see [Skipped](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#skipped). |
-| Why will `d` in Disk not clean an item? | It is outside the allowed folders. The box says why. See [The Path Check](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#the-path-check). |
+| Why can I not clean from Disk or Large Files? | They are view only, so looking never changes a file. Clean from Quick Clean or Deep Clean, which show every path and ask first. See [Quick Clean](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#quick-clean). |
 | Why is my free space different from Finder? | Finder adds purgeable space, which macOS clears on its own when space runs low. Home shows both numbers. See [Home](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#home) and [Terms](https://github.com/ado11231/neet/blob/master/docs/FEATURES.md#terms). |
 
 ## Project Links
