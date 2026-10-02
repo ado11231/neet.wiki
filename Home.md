@@ -1,4 +1,4 @@
-# neet Wiki
+# neet
 
 * neet is a terminal app for cleaning and managing your Mac. It moves files to the Trash, never deletes them, and shows every path before anything moves.
 * This wiki is a map. Every doc lives in the [repository](https://github.com/ado11231/neet/tree/master/docs), and the links here point there, so there is only one copy to keep current.
