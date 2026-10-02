@@ -20,6 +20,7 @@
 * [Home](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#home)
 * [Skipped](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#skipped)
 * [Disk](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#disk)
+* [Quick Clean](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#quick-clean)
 * [Clean](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#clean)
 * [Review, Confirm, And Move](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#review-confirm-and-move)
 * [Large Files](https://github.com/ado11231/neet/blob/master/docs/INTERFACE.md#large-files)
