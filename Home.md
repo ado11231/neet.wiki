@@ -33,7 +33,7 @@
 | Question | Answer |
 | --- | --- |
 | Can neet delete my files for good? | No. Everything goes to the Trash, and Put Back restores it. See [The Promises](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#the-promises). |
-| Which folders can Clean touch? | Only a short fixed list of cache, log, and build folders. See [Allowed Folders](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#allowed-folders). |
+| Which folders can Deep Clean touch? | Only a short fixed list of cache, log, and build folders. See [Allowed Folders](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#allowed-folders). |
 | Which folders are never touched? | Your own files, cloud files, keychains, and SSH keys, among others. See [Protected Folders](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#protected-folders). |
 | What does each cleanup rule remove? | See [Built In Rules](https://github.com/ado11231/neet/blob/master/docs/FEATURES.md#built-in-rules) and [Risk Levels](https://github.com/ado11231/neet/blob/master/docs/FEATURES.md#risk-levels). |
 | Can I write my own rules? | Yes, in `~/.config/neet/rules/`. See [Cleanup Rules](https://github.com/ado11231/neet/blob/master/docs/SAFETY.md#cleanup-rules). |
