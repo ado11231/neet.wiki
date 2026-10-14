@@ -1,5 +1,3 @@
-<h1 align="center">neet</h1>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/ado11231/neet/images/neet.svg" width="240" alt="Sleeping cat above the neet name">
 </p>
